@@ -1,0 +1,9 @@
+{
+  "name": "login-webpage",
+  "version": "1.0.0",
+  "description": "Interactive pull-lamp authentication portal with physics cord, glassmorphism login card, and full sign-in / sign-up workflow",
+  "private": true,
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  }
+}
